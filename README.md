@@ -2,7 +2,7 @@
 
 **Branch-JEPA: Finite-Support Predictive Distributions for JEPA World Models**
 
-[AAAI 2027 · Main Technical Track](https://aaai.org/conference/aaai/aaai-27/) · [arXiv:2607.05238](https://arxiv.org/abs/2607.05238) · [PyTorch example](branch_jepa.py)
+**AAAI 2027 · Main Technical Track** · [Camera-ready PDF](Branch-JEPA.pdf) · [arXiv:2607.05238](https://arxiv.org/abs/2607.05238) · [PyTorch example](branch_jepa.py)
 
 Zhi Song, Ximing Xing, Zhenchao Tang, Hanbo Huang, Jiehui Huang, Weilong Yan, Tianxu Lv, Minghao Yang, Zhongzheng Niu, Fan Xu, Bing He, Lusheng Wang, Jianhua Yao
 
@@ -49,7 +49,7 @@ The first two rows hold the loss, six outputs and downstream parameter count fix
 | Branch in the predictor | 2.0811 |
 | Branch in the predictor and add latent ES | 2.0766 |
 
-Mean over five seeds and 24,988 validation scenes. The figures, authors and results here follow the accepted AAAI-27 manuscript. Earlier preprint versions differ.
+Mean over five seeds and 24,988 validation scenes. The [AAAI-27 camera-ready manuscript](Branch-JEPA.pdf) includes the updated author list, figures and comparisons. Earlier arXiv versions differ.
 
 ## Citation
 
@@ -66,4 +66,4 @@ Mean over five seeds and 24,988 validation scenes. The figures, authors and resu
 }
 ```
 
-Figures 1 and 3 from Song et al., *Branch-JEPA*, AAAI-27. © 2027 Association for the Advancement of Artificial Intelligence. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Paper and Figures 1 and 3 by Song et al., *Branch-JEPA*, AAAI-27. © 2027 Association for the Advancement of Artificial Intelligence. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
